@@ -15,5 +15,5 @@ Themes can be found [Here](https://drive.google.com/drive/folders/13kvdAjsi-kh3d
 ![MacOSX Screenshot](https://forums.macrumors.com/attachments/arcticfox-screenshot-png.788418/)
 64-bit Mac OS X 10.6
 
-![ppc32 linux screen shot](https://forums.macrumors.com/attachments/minig4-lubuntu-png.798794/)
+![ppc32 linux screen shot](https://forums.macrumors.com/attachments/af-built-on-lubuntu-ppc-png.803943/)
 32-bit PowerPC Linux
