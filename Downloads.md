@@ -2,7 +2,7 @@
 
 Download 27.9.11 32-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/open?id=1hQoSCXvXl8o8GGm2T0ZjFtBi0rgNnjTX)
 
-Download 27.9.11 64-bit Intel Mac OS X 10.6 and up .dmg [Here](https://drive.google.com/open?id=1JokjJHOfw3QY_j39r9xZMyDu3WODq6ub)
+Download 27.9.12 64-bit Intel Mac OS X 10.6 and up .dmg [Here](https://drive.google.com/open?id=1iTzON3npfYiXnWUSqzuHAfYjP9RwY-TO)
 
 Download 27.9.11 32-bit PowerPC Linux version generic build for G3/G4/G5 [Here](https://drive.google.com/open?id=1yWhGl-MCtLh_srms6TLYBaDki1eOAajx)
 
