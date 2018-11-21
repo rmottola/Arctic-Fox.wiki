@@ -29,3 +29,7 @@ Change Log
         - New icons for Mac and Linux users. My old ones were too hard to see on transparent docks.
         - Fixed glitchy yahoo mail by adding a custom UA for it.
         - Disabled Plug-Ins by default. (Can be enabled or set to click to enable through prefs pane.)
+* 27.9.12
+        - General web compatibility fixes, updated release notes and link, updated vendor and manual update
+          links, and some under the hood changes to allow native building of 32 and 64-bit on 10.6.
+
