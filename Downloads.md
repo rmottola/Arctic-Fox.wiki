@@ -4,7 +4,9 @@ Download 27.9.12 32-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com
 
 Download 27.9.12 64-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/open?id=1iTzON3npfYiXnWUSqzuHAfYjP9RwY-TO)
 
-Download 27.9.12 32-bit PowerPC Linux generic build for G3/G4/G5 [Here](https://drive.google.com/open?id=17_HG8KuqJiXNKqVzOwB03CXSAHi9S1bR)
+Download 27.9.12 32-bit PowerPC Linux build for G3/G4/G5 [Here](https://drive.google.com/open?id=17_HG8KuqJiXNKqVzOwB03CXSAHi9S1bR)
+
+Download 27.9.12 64-bit x86_64 Linux build [Here](https://drive.google.com/open?id=18KJzPlqaVVPxlsvkKCjpImcFmxU4mTRX)
 
 Add-ons and extensions can be found [Here](https://drive.google.com/drive/folders/1cABUUmtLwbZWjMWuLl7Na6mxzPwDfk6B)
 
