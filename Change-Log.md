@@ -56,5 +56,19 @@ Change Log
 - Backport of Mozilla Bug 1493347: Drop DataChannelListener on Destroy() (2469aad46)
 - first add _setCanonicalName and then apply Mozilla Bug Bug 1236638 - Add JSFunction::setAtom and use it in _SetCanonicalName intrinsic to fire the pre-barrier (3405e66a5)
 - Backport of Mozilla Bug 1226762 - Add support for getting original builtin constructors and prototypes in self-hosted code. (a67be4304)
+* 27.9.13
+- Bug 1139665 - Check content load policy in FetchDriver. r=baku (25ded6c22f64)
+- Bug 1143857 - Add FormData serialize support to Fetch API. r=ehsan (1ff28a6f0b77) and enable fetch API in pref.
+- best possible (for now)  backport of Mozilla M1487964 (7f48c9cd3)
+- upgrade ContentPolicy to InternalContentPolicyType and ExternalContentPolicyType (61759ab90)
+- backport of Mozilla M1499028 (c60dccc45)
+- backport of mozilla fix M1510471 (3c5b4fb0e)
+- new attributes useful for updates (332ff7f30) (partly applied)
+- do not use id as ivar, since it is a reserved Obj-C word and confuses the compiler (0ea1f06a8)
+- backport SnprintfLiteral from FireFox (f6a739f86)
+- upgrade libnestegg to FF 49 version and remove custom allocator (33aa4fca7)
+- complete nestegg update as per 84b4b7e346b8 (f389029cf)
+- backport attempt for FF mozilla-bug 1269171 (f3dfdfeac)
+- backport fix for C++11 (8dbecac3a)
 
 
