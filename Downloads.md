@@ -1,4 +1,4 @@
-
+I forgot to change the build version to 27.9.13 in our tree. All of these are new builds dated 12/12 & 12/13 2018. Doh! If you downloaded before these dates, please update to these builds, and happy holidays from us to you.
 
 Download 27.9.12 32-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/open?id=193uKPo2gPhVUbRojCxFf8IoN2EPnWTlq)
 
