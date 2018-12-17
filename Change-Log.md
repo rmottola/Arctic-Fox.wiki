@@ -33,7 +33,7 @@ Change Log
         - General web compatibility fixes, updated release notes and link, updated vendor and manual update
           links, and some under the hood changes to allow native building of 32 and 64-bit on 10.6.
 * 27.9.12 - extended
-        - Backport of Mozilla Bug 1500759 - Root parameter dictionaries in AesTask::Init() r=keeler a=abillings     (1cddfcec4)
+- Backport of Mozilla Bug 1500759 - Root parameter dictionaries in AesTask::Init() r=keeler a=abillings     (1cddfcec4)
 - Better scoping for code in IDBObjectStore::GetAddInfo. (bcfce71cb)
 - backport of Mozilla Bug 1507907 - null check result of CFDateFormatterCreate (a68b23bec)
 - backport of Mozilla Bug 1505181 - Use canonical function in TypeNewScript::rollbackPartiallyInitializedObjects (ffc7b3714)
