@@ -1,7 +1,7 @@
 
 Download 27.9.13 32-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/file/d/1ncI70VEGuA3WMCyP535AKO8R1oDYvmPz/view?usp=sharing)
 
-Download 27.9.12 64-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/open?id=1iTzON3npfYiXnWUSqzuHAfYjP9RwY-TO)
+Download 27.9.13 64-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/file/d/1gP98qureTe8Mso7ZZ5_fuSexGVUe8qkn/view?usp=sharing)
 
 Download 27.9.12 32-bit PowerPC Linux build for G4/G5 [Here](https://drive.google.com/open?id=17_HG8KuqJiXNKqVzOwB03CXSAHi9S1bR)
 
