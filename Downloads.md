@@ -3,9 +3,7 @@ Download 27.9.14 32-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com
 
 Download 27.9.14 64-bit Intel Mac OS X 10.6 .dmg [Here](https://drive.google.com/file/d/1RkDwoAzXfIhr-9KFwnAVhTzrX72Us5ys/view?usp=sharing)
 
-Download 27.9.13 32-bit PowerPC Linux by xeno74 [Here](https://drive.google.com/file/d/1G5MnT7R4GCdA91iLBDLAoa-flz7kFgRc/view?usp=sharing)
-
-Download 27.9.13 64-bit x86_64 Linux build [Here](https://drive.google.com/file/d/1vMMcNE0LW1SD2OwRQ3hOA7HUZuaNUQjf/view?usp=sharing)
+Download 27.9.13 32-bit PowerPC G3/G4/G5 Linux (contributed by xeno74) [Here](https://drive.google.com/file/d/1G5MnT7R4GCdA91iLBDLAoa-flz7kFgRc/view?usp=sharing)
 
 Add-ons and extensions can be found [Here](https://drive.google.com/drive/folders/1cABUUmtLwbZWjMWuLl7Na6mxzPwDfk6B)
 
