@@ -5,7 +5,7 @@ Download 27.9.15 64-bit Intel Mac OS X 10.6 and above [Here](https://drive.googl
 
 Download 27.9.14 32-bit PowerPC (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/1IQI0m0FMm4jvhCtsiPTo8p3WgGlJMjgG/view?usp=sharing) Please note this version is unstable. New build coming soon.
 
-Download 27.9.14 64-bit PowerPC (Fedora/OpenSuse/Debian) Linux contributed by xeno74 [Here](http://www.xenosoft.de/arcticfox-27.9.14.linux-powerpc64.tar.bz2) Please note this version is unstable. New build coming soon.
+Download 27.9.15 64-bit PowerPC (Fedora/OpenSuse/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.15.linux-powerpc64.tar.bz2)
 
 Add-ons and extensions can be found [Here](https://drive.google.com/drive/folders/1cABUUmtLwbZWjMWuLl7Na6mxzPwDfk6B)
 
