@@ -5,6 +5,8 @@ Download 27.9.15 64-bit Intel Mac OS X 10.6 and above [Here](https://drive.googl
 
 Download 27.9.15 32-bit PowerPC G4/G5 (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/11UKSwynpzgf6MKi0PN-ULgPpEAHXZAGe/view?usp=sharing) 
 
+Download 27.9.15 32-bit PowerPC G3 (no altivec) Linux [Here](https://drive.google.com/file/d/1bfp-LNvRQOe5UeB1n57_olBUm6A098MZ/view?usp=sharing)
+
 Download 27.9.15 64-bit PowerPC (Fedora/OpenSuse/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.15.linux-powerpc64.tar.bz2)
 
 Add-ons and extensions can be found [Here](https://drive.google.com/drive/folders/1cABUUmtLwbZWjMWuLl7Na6mxzPwDfk6B)
