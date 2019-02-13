@@ -19,6 +19,6 @@ Mac OS X users: Use the 32-bit version if you want to use the older 32-bit plugi
 
 For a better YouTube experience on low spec machines install GreaseMonkey and the ViewTube script. On Mac Arctic Fox will use the QuickTime browser plugin to play videos, and if you are on Linux install the vlc-browser-plugin.
 
-To combat against javascript heavy sites, i recommend a mobile user agent override. In about:config and a new string "general.useragent.override" and use this override "Mozilla/5.0 (Linux; ppc; Mobile; rv:52.0) Gecko/20100101 Arcticfox/27.9.15". This will speed up sites like msn.com, bbc.co.uk, facebook, twitter etc and force a tablet style layout.
+To combat against javascript heavy sites, i recommend a mobile user agent override. In about:config add a new string "general.useragent.override" and use this override "Mozilla/5.0 (Linux; ppc; Mobile; rv:52.0) Gecko/20100101 Arcticfox/27.9.15". This will speed up sites like msn.com, bbc.co.uk, facebook, twitter etc and force a tablet style layout.
 
 Arctic Fox is released "as-is" with the hope that it will be useful. As such, there is no warranty of any kind.
