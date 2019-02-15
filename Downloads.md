@@ -9,6 +9,8 @@ Download 27.9.15 32-bit PowerPC G3 (no altivec) Linux [Here](https://drive.googl
 
 Download 27.9.15 64-bit PowerPC (Fedora/OpenSuse/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.15.linux-powerpc64.tar.bz2)
 
+Builds for older PowerPC Debian8/Ubuntu14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=60#p47158)
+
 Add-ons and extensions can be found [Here](https://drive.google.com/drive/folders/1cABUUmtLwbZWjMWuLl7Na6mxzPwDfk6B)
 
 Themes can be found [Here](https://drive.google.com/drive/folders/13kvdAjsi-kh3dO8mWtNGtyI5RAuOjmHf)
