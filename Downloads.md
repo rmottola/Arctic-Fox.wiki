@@ -1,5 +1,5 @@
 
-Download 27.9.15 32-bit Intel Mac OS X 10.6 and above [Here](https://drive.google.com/file/d/1-SA_lYBc9ZZ7Abum_VwSLC0R-Zn_6cLp/view?usp=sharing)
+Download 27.9.16 32-bit Intel Mac OS X 10.6 and above [Here](https://drive.google.com/file/d/1FHp5Lswh35mxRXz4rNr1nMT_IFG8p5-A/view?usp=sharing)
 
 Download 27.9.16 64-bit Intel Mac OS X 10.6 and above [Here](https://drive.google.com/file/d/1k8bp6CQ1VpJL5q5KHcyRxSSfE8Mm7D4e/view?usp=sharing)
 
