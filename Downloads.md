@@ -5,7 +5,7 @@ Download 27.9.16 64-bit Intel Mac OS X 10.6 and above [Here](https://drive.googl
 
 Download 27.9.16 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/1nt_XAW_AqgxEESiJsHdPMVHlbXZjfGsg/view?usp=sharing) 
 
-Download 27.9.15 64-bit PowerPC (Fedora/OpenSuse/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.15.linux-powerpc64.tar.bz2)
+Download 27.9.16 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.16.linux-powerpc64.tar.bz2)
 
 Contributed builds for PowerPC Debian8/9 - Ubuntu16/14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=60#p47158)
 
