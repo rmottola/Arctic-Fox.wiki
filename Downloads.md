@@ -3,7 +3,7 @@ Download 27.9.16 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.16 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1k8bp6CQ1VpJL5q5KHcyRxSSfE8Mm7D4e/view?usp=sharing)
 
-Download unofficial 64-bit Intel Mac OS X 10.7+ [Here](https://drive.google.com/file/d/1-Vo1Y1RkJhJnak9ovVsxYWT7SkzK2Xz4/view?usp=sharing). NOTE: This build is just a rebrand of PM28 and not part of our github source tree. It has better web compliance due to the newer code. It will not however build or run on 10.6 and i will not rebuild for every minor point release. The original source {minus the arcticfox branding} is available [Here](https://github.com/MoonchildProductions/UXP/releases).
+Download unofficial 64-bit Intel Mac OS X 10.7+ [Here](https://drive.google.com/file/d/1-Vo1Y1RkJhJnak9ovVsxYWT7SkzK2Xz4/view?usp=sharing). NOTE: This build is just a rebrand of PM28 and not part of our github source tree. It has better web compliance due to the newer code base. It will not however build or run on 10.6 and i will not rebuild for every minor point release. Please do not report bugs about this version. The original source {minus the arcticfox branding} is available [Here](https://github.com/MoonchildProductions/UXP/releases).
 
 Download 27.9.16 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/1nt_XAW_AqgxEESiJsHdPMVHlbXZjfGsg/view?usp=sharing) 
 
