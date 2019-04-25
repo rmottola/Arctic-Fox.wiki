@@ -3,7 +3,7 @@ Download 27.9.16 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.16 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1k8bp6CQ1VpJL5q5KHcyRxSSfE8Mm7D4e/view?usp=sharing)
 
-Download unofficial 64-bit Intel Mac OS X 10.7+ [Here](https://drive.google.com/file/d/1-Vo1Y1RkJhJnak9ovVsxYWT7SkzK2Xz4/view?usp=sharing). NOTE: This build is just a rebrand of PM28 and not part of our github source tree. It has better web compliance due to the newer code base. It will not however build or run on 10.6 and i will not rebuild for every minor point release. Please do not report bugs about this version. The original source {minus the arcticfox branding} is available [Here](https://github.com/MoonchildProductions/UXP/releases).
+Download OS X unofficial Palemoon 28 64-bit Intel Mac OS X 10.7+ [Here](https://forum.palemoon.org/viewforum.php?f=41&sid=e929fd25aa334cb6f0248c87754e4d17). If you have 10.7 or higher i recommend the unofficial builds of Pale Moon or Basilisk as both offer better web compatibility than what we can offer with Arctic Fox. I build the MacOS versions of these for them, so give them a spin. :)
 
 Download 27.9.16 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/1nt_XAW_AqgxEESiJsHdPMVHlbXZjfGsg/view?usp=sharing) 
 
