@@ -1,9 +1,10 @@
 
 Download 27.9.17 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1CtpcENshS8tGYB32wBmJ8lYPkrGpztiE/view?usp=sharing)
 
-Download 27.9.17 64-bit Intel Mac OS X 10.6 - (Not available yet. 64-bit build machine is currently down.)
+Download 27.9.17 64-bit Intel Mac OS X 10.6 - (64-bit build machine is currently down.)
 
 If you are a current user of AF on Mac, you may experience a crash on launch due to major under the hood changes in this release. Don't panic. Keep clicking the "reopen" dialog button 4-5 times until the image below pops up. Click "reset user preferences to AF defaults" box, then click "make changes and restart".
+
 [![crash-dialog.png](https://i.postimg.cc/0Q2nzRQJ/crash-dialog.png)](https://postimg.cc/7Cd0RRSx)
 
 Download OS X unofficial Palemoon 28 64-bit Intel Mac OS X 10.7+ [Here](https://forum.palemoon.org/viewforum.php?f=41&sid=e929fd25aa334cb6f0248c87754e4d17). If you have 10.7 or higher i recommend the unofficial builds of Pale Moon or Basilisk as both offer better web compatibility than what we can offer with Arctic Fox. I build the MacOS versions of these for them, so give them a spin.
