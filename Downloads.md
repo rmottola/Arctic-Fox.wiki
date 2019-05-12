@@ -1,9 +1,9 @@
 
 Download 27.9.17 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1CtpcENshS8tGYB32wBmJ8lYPkrGpztiE/view?usp=sharing)
 
-Download 27.9.17 64-bit Intel Mac OS X 10.6 - (64-bit build machine is currently down.)
+Download 27.9.17 64-bit Intel Mac OS X 10.6 (64-bit build machine is currently down.)
 
-If you are a current user of AF on Mac, you may experience a crash on launch due to major under the hood changes in this release. Don't panic. Keep clicking the "reopen" dialog button 4-5 times until the image below pops up. Click "reset user preferences to AF defaults" box, then click "make changes and restart".
+If you are a current user of AF on Mac, you *might* experience a crash on launch after updating due to major under the hood changes in this release. Don't panic. Keep clicking the "reopen" dialog button 4-5 times until the image below pops up. Click "reset user preferences to AF defaults" box, then click "make changes and restart". Clean profiles (no extensions/plugins) and Linux are not affected.
 
 [![crash-dialog.png](https://i.postimg.cc/0Q2nzRQJ/crash-dialog.png)](https://postimg.cc/7Cd0RRSx)
 
