@@ -258,6 +258,9 @@ Change Log
 -    Bug 1157065 - GFX: 2D: Implement skia::Convolve in LS3 MMI. * skia::ConvolveVertically * skia:ConvolveHorizontally * skia:ConvolveHorizontally4 (445c1a6) (6dd0dba0a)
 -    Update certs/pins/tld's from Firefox 66
 
+- Any changes from here on out will be listed on the releases page. 
+- https://github.com/wicknix/Arctic-Fox/releases/
+
 
 
 
