@@ -3,7 +3,7 @@ Download 27.9.17 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.17 64-bit Intel Mac OS X 10.6 (64-bit build machine is currently down.)
 
-If you are a current user of AF on Mac, you *might* experience a crash on launch after updating due to major under the hood changes in this release. Don't panic. Keep clicking the "reopen" dialog button 4-5 times until the image below pops up. Click "reset user preferences to AF defaults" box, then click "make changes and restart". Clean profiles (no extensions/plugins) and Linux are not affected.
+If you are a current user of AF on Mac, you *might* experience a crash on launch after updating due to major under the hood changes in this release. Don't panic. Keep clicking the "reopen" dialog button 4-5 times until the image below pops up. Click "reset user preferences to AF defaults" box, then click "make changes and restart". Clean profiles (no extensions/plugins) and Linux/BSD are not affected.
 
 [![crash-dialog.png](https://i.postimg.cc/0Q2nzRQJ/crash-dialog.png)](https://postimg.cc/7Cd0RRSx)
 
@@ -17,8 +17,8 @@ Contributed builds for PowerPC Debian8/9 - Ubuntu16/14/12/10 found [Here](http:/
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/)
 
-![MacOSX Screenshot](https://forums.macrumors.com/attachments/arcticfox-screenshot-png.788418/)
-64-bit Mac OS X 10.6
+[![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
+32-bit Mac OS X 10.6
 
 ![ppc32 linux screen shot](https://forums.macrumors.com/attachments/af-built-on-lubuntu-ppc-png.803943/)
 32-bit PowerPC Linux
