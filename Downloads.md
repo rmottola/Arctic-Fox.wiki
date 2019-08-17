@@ -1,3 +1,4 @@
+Unstable bleeding edge 32-bit Mac 27.9.18a1 [Here](https://drive.google.com/file/d/1G7xEFTVgeKNdrZr-Uh1PZ1fjFTtmabeY/view?usp=sharing)
 
 Download 27.9.17 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1CtpcENshS8tGYB32wBmJ8lYPkrGpztiE/view?usp=sharing)
 
