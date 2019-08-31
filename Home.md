@@ -13,11 +13,11 @@ Main features:
     Support for the older Pale Moon *27* and lecagycollector extensions and themes
     Many customization and configuration options
 
-Arctic Fox does not support webextensions. Please only use verified working or ported add-ons from Pale Moons repository ( http://addons.palemoon.org/extensions/ ) and choose the version designed for v27, or try your luck with older Firefox extensions from https://legacycollector.org/
+Arctic Fox does not support WebExtensions. Please only use verified working or ported add-ons from Pale Moons repository ( http://addons.palemoon.org/extensions/ ) and choose the version designed for v27, or try your luck with older Firefox extensions from https://legacycollector.org/
 
 Mac OS X users: Use the 32-bit version if you want to use the older 32-bit plugins, like silverlight (for netflix).
 
-For a better YouTube experience on low spec machines install GreaseMonkey and the ViewTube script. On Mac Arctic Fox will use the QuickTime browser plugin to play videos, and if you are on Linux install the vlc-browser-plugin.
+For a better YouTube experience on low spec machines install GreaseMonkey and the ViewTube script. On Mac Arctic Fox will use the QuickTime browser plugin to play videos, and if you are on Linux apt install browser-plugin-vlc.
 
 To combat against javascript heavy sites, i recommend a mobile user agent override. In about:config add a new string "general.useragent.override" and use this override "Mozilla/5.0 (Linux; ppc; Mobile; rv:52.0) Gecko/20100101 Arcticfox/27.9.15". This will speed up sites like msn.com, bbc.co.uk, facebook, twitter etc and force a tablet style layout.
 
