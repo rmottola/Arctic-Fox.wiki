@@ -5,7 +5,7 @@ Download 27.9.18 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 64-bit Intel Mac OS X 10.7+ [Here](https://forum.palemoon.org/viewforum.php?f=41&sid=e929fd25aa334cb6f0248c87754e4d17). If you have 10.7 or higher i recommend the unofficial builds of Pale Moon 28 as it offers better web compatibility than what we can offer with Arctic Fox at this time.
 
-Download 27.9.18a1 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian9) Linux [Here](https://drive.google.com/file/d/1WLmKz0vTD_ErmAutTgRPIpgqblI_jlry/view?usp=sharing)
+Download 27.9.18a1 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1WLmKz0vTD_ErmAutTgRPIpgqblI_jlry/view?usp=sharing)
 
 Download 27.9.18a1 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18a1.linux-powerpc64.tar.bz2)
 
