@@ -10,10 +10,10 @@ Main features:
     Support for easily-created lightweight themes (skins)
     Smooth and speedy page drawing and script processing
     Support for many _legacy_ Firefox extensions
-    Support for the older Pale Moon *27* extensions and themes
+    Support for the older Pale Moon *27* and lecagycollector extensions and themes
     Many customization and configuration options
 
-Arctic Fox does not support jetpack or webextensions. Please only use verified working or ported add-ons from Pale Moons repository ( http://addons.palemoon.org/extensions/ ) and choose the version designed for v27, or get the tested ones linked from our download page. Some untested firefox add-ons may severely break your browser!
+Arctic Fox does not support webextensions. Please only use verified working or ported add-ons from Pale Moons repository ( http://addons.palemoon.org/extensions/ ) and choose the version designed for v27, or try your luck with older Firefox extensions from https://legacycollector.org/
 
 Mac OS X users: Use the 32-bit version if you want to use the older 32-bit plugins, like silverlight (for netflix).
 
