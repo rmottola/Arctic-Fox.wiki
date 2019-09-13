@@ -7,7 +7,7 @@ Download 27.9.18 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https:
 
 Download 27.9.18a1 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18a1.linux-powerpc64.tar.bz2)
 
-Contributed builds for PowerPC Debian8/9 - Ubuntu16/14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=60#p47158)
+Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=120#p48835)
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) and [Here](https://legacycollector.org/)
 
