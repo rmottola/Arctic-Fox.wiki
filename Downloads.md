@@ -3,8 +3,6 @@ Download 27.9.18 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.18 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1TEm0NpBRdT6lHrRda__zfgiyW7vao69e/view?usp=sharing)
 
-Download 64-bit Intel Mac OS X 10.7+ [Here](https://forum.palemoon.org/viewforum.php?f=41&sid=e929fd25aa334cb6f0248c87754e4d17). If you have 10.7 or higher i recommend the unofficial builds of Pale Moon 28 as it offers better web compatibility than what we can offer with Arctic Fox at this time.
-
 Download 27.9.18 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1n-WQJfuabr_K69XrdlRWE1MzoWKc5g1S/view?usp=sharing)
 
 Download 27.9.18a1 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18a1.linux-powerpc64.tar.bz2)
@@ -12,6 +10,8 @@ Download 27.9.18a1 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74
 Contributed builds for PowerPC Debian8/9 - Ubuntu16/14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=60#p47158)
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) and [Here](https://legacycollector.org/)
+
+Looking for something for Mac 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
 
 [![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
 32-bit Mac OS X 10.6
