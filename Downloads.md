@@ -5,13 +5,13 @@ Download 27.9.18 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.18 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1n-WQJfuabr_K69XrdlRWE1MzoWKc5g1S/view?usp=sharing)
 
-Download 27.9.18a1 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18a1.linux-powerpc64.tar.bz2)
+Download 27.9.18 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-powerpc64.tar.bz2)
 
 Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=120#p48835)
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) and [Here](https://legacycollector.org/)
 
-Looking for something for Mac 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
+Looking for an updated browser for Mac 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
 
 [![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
 32-bit Mac OS X 10.6
