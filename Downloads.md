@@ -13,6 +13,8 @@ Download 27.9.18 32-bit PowerPC GNUSPE (Debian 10) Linux (contributed by xeno74)
 
 Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=120#p48835)
 
+**NEW** Download 27.9.18 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.18.win32-20191005.7z)
+
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) and [Here](https://legacycollector.org/)
 
 Looking for an updated browser for Mac 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
