@@ -1,9 +1,10 @@
+If you get startup crashes with this release (27.9.19) on OS X, keep force reopening it until a dialog box pops up. Select "reset preferences to arctic fox defaults" will fix it. Otherwise you can create a new profile, then copy the contents of your old profile over. Sorry for headache.
 
-Download 27.9.18 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1s4BOrV9UBLjXiwudpMFW0vyz9CekKRRZ/view?usp=sharing)
+Download 27.9.19 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1iRrwpaQQ3ReVcIxXZSr5JLixR0JHEJ9d/view?usp=sharing)
 
-Download 27.9.18 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1TEm0NpBRdT6lHrRda__zfgiyW7vao69e/view?usp=sharing)
+Download 27.9.19 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/128E1gein07LbvA3RE4skakY1iny5AYZh/view?usp=sharing)
 
-Download 27.9.18 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1n-WQJfuabr_K69XrdlRWE1MzoWKc5g1S/view?usp=sharing)
+Download 27.9.19 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1NWIO34HXnqWrl9eZLmUWU81M0uge__0t/view?usp=sharing)
 
 Download 27.9.18 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-powerpc64.tar.bz2)
 
