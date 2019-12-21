@@ -12,9 +12,9 @@ Download 27.9.18 32-bit PowerPC SPE (Debian 10) Linux (contributed by xeno74) [H
 
 Download 27.9.18 32-bit PowerPC GNUSPE (Debian 10) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-gnuspe-powerpc.tar.bz2)
 
-Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&t=4205&start=120#p48835)
+Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](https://forums.macrumors.com/threads/arctic-fox-web-browser-for-10-6-32-64-bit.2133051/page-24?post=28079340#post-28079340)
 
-**NEW** Download 27.9.18 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.18.win32-20191005.7z)
+Download 27.9.18 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.18.win32-20191005.7z)
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) and [Here](https://legacycollector.org/)
 
