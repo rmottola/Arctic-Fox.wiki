@@ -6,7 +6,7 @@ Download 27.9.19 64-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 Download 27.9.19 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https://drive.google.com/file/d/1NWIO34HXnqWrl9eZLmUWU81M0uge__0t/view?usp=sharing)
 
-Download 27.9.18 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-powerpc64.tar.bz2)
+Download 27.9.19 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.19.linux-powerpc64.tar.bz2)
 
 Download 27.9.18 32-bit PowerPC SPE (Debian 10) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-powerpcspe.tar.bz2)
 
