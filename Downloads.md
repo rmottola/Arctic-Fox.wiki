@@ -1,6 +1,6 @@
 If you get startup crashes with this release (27.9.19) on OS X, keep force reopening it 5-10 times until a dialog box pops up. Selecting "reset preferences to arctic fox defaults" will fix it. Sorry for inconvenience. We are looking in to the cause. Linux/BSD/Win32 it seems are unaffected.
 
-Test build of 27.10.1. *Should* fix startup crashes on OSX: [Here] (https://drive.google.com/file/d/19c6kbobXJXX_DNmTiUf1Maqqs26C2ZyP/view?usp=sharing)
+Test build of 27.10.1. *Should* fix startup crashes on OSX: [Here](https://drive.google.com/file/d/19c6kbobXJXX_DNmTiUf1Maqqs26C2ZyP/view?usp=sharing)
 
 Download 27.9.19 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1iRrwpaQQ3ReVcIxXZSr5JLixR0JHEJ9d/view?usp=sharing)
 
