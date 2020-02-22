@@ -10,10 +10,6 @@ Download 27.9.19 32-bit PowerPC G3/G4/G5 (Ubuntu16/Debian10) Linux [Here](https:
 
 Download 27.9.19 64-bit PowerPC (Fedora/OpenSUSE) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.19.linux-powerpc64.tar.bz2)
 
-Download 27.9.18 32-bit PowerPC SPE (Debian 10) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-powerpcspe.tar.bz2)
-
-Download 27.9.18 32-bit PowerPC GNUSPE (Debian 10) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.18.linux-gnuspe-powerpc.tar.bz2)
-
 Contributed builds for older PowerPC Debian8/9 - Ubuntu14/12/10 found [Here](https://forums.macrumors.com/threads/arctic-fox-web-browser-for-10-6-32-64-bit.2133051/page-24?post=28079340#post-28079340)
 
 Download 27.9.19 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.19.win32-20191221.7z)
