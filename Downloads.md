@@ -1,10 +1,10 @@
-I will no longer be building separate 64-bit OSX binaries. 32-bit is smaller, faster, supports tons more legacy plugins, and supports both 32/64-bit core duo / core 2 duo machines.
+I will no longer be building separate 64-bit OS X binaries. 32-bit is smaller, faster, supports tons more legacy plugins, and supports both 32/64-bit core duo / core 2 duo machines.
 
 Download 27.10.1 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1FQfqyMMmYynaa5NrPG66f4AFarGGViRS/view?usp=sharing)
 
 PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 /10 / Sid and Void-PPC (glibc version).
 
-Download 27.9.19 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/file/d/1NWIO34HXnqWrl9eZLmUWU81M0uge__0t/view?usp=sharing)
+Download 27.10.1 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/file/d/1A_QDBFbHBwwKRsBWrTyx4QBSOTUdtpk8/view?usp=sharing)
 
 Download 27.9.19 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.19.linux-powerpc64.tar.bz2)
 
