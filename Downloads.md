@@ -1,6 +1,6 @@
 I will no longer be building separate 64-bit OSX binaries. 32-bit is smaller, faster, supports tons more legacy plugins, and supports both 32/64-bit core duo / core 2 duo machines.
 
-Download 27.10.1 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1j6u6ysNOTn5nfgm0pOlYveVTz3Z_O6Bj/view?usp=sharing)
+Download 27.10.1 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1FQfqyMMmYynaa5NrPG66f4AFarGGViRS/view?usp=sharing)
 
 PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 /10 / Sid and Void-PPC (glibc version).
 
