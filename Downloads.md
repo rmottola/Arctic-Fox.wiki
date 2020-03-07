@@ -1,4 +1,4 @@
-I will no longer be building separate 64-bit OS X binaries. 32-bit is smaller, faster, supports tons more legacy plugins, and supports both 32/64-bit core duo / core 2 duo machines.
+I will no longer be building separate 64-bit OS X binaries. 32-bit is smaller, faster, and supports tons more legacy plugins. It also frees up that machine for other things i want to do.
 
 Download 27.10.1 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1FQfqyMMmYynaa5NrPG66f4AFarGGViRS/view?usp=sharing)
 
