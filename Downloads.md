@@ -6,7 +6,7 @@ PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 /10 / Sid 
 
 Download 27.10.1 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/file/d/1A_QDBFbHBwwKRsBWrTyx4QBSOTUdtpk8/view?usp=sharing)
 
-Download 27.9.19 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.9.19.linux-powerpc64.tar.bz2)
+Download 27.10.1 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.10.1.linux-powerpc64.tar.bz2)
 
 Download 27.9.19 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.19.win32-20191221.7z)
 
