@@ -14,6 +14,9 @@ Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/)
 
 Looking for an updated browser for Mac 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [this](https://randommacstuff.blogspot.com/p/interweb-browser.html)
 
+Firefox 52.9 port for 10.6 (Amazing. I didn't think it was possible) by parrotgeek. It looks to not have any bug fixes or security updates, but it works great on sites broken in Arctic Fox and makes a great backup browser where needed.
+Download [Here](https://parrotgeek.com/dl.php?file=FirefoxLegacySL_52.9.1p1.zip)
+
 [![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
 
 
