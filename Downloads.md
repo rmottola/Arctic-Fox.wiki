@@ -8,7 +8,7 @@ Download 27.10.1 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/f
 
 Download 27.10.1 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.10.1.linux-powerpc64.tar.bz2)
 
-Download 27.9.19 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.9.19.win32-20191221.7z)
+Download 27.10.1 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.10.1.win32-20200725.7z)
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) (use versions made for v27)
 
