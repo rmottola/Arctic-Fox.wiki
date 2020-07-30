@@ -25,3 +25,7 @@ Looking for more browsers for 10.6, 10.7 & 10.8? Try [this](https://randommacstu
 
 
 64-bit PowerPC Linux
+
+![ppc10.5 screenshot](https://forums.macrumors.com/attachments/af-macppc-png.824468/)
+
+32-bit PowerPC OS X 10.5
