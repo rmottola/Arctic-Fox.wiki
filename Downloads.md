@@ -10,6 +10,8 @@ Download 27.10.1 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by x
 
 Download 27.10.1 32-bit Windows XP (contributed by roytam1) [Here](http://o.rths.ml/gpc/files1.rt/arcticfox-27.10.1.win32-20200725.7z)
 
+Download 27.9.15 32-bit PowerPC OS X 10.4/10.5 (UNOFFICIAL) [Here](https://forums.macrumors.com/threads/so-this-finally-happened-sort-of.2172031/)
+
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) (use versions made for v27)
 
 Looking for more browsers for 10.6, 10.7 & 10.8? Try [this](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [this](https://randommacstuff.blogspot.com/p/interweb-browser.html)
