@@ -3,7 +3,7 @@ Download 27.11.0 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file
 
 PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 /10 / Sid and Void-PPC (glibc version).
 
-Download 27.10.1 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/file/d/1A_QDBFbHBwwKRsBWrTyx4QBSOTUdtpk8/view?usp=sharing)
+Download 27.11.0 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/file/d/1E2xKDgJWIEzkSWaeKJkQuC2i_TdskSgk/view?usp=sharing)
 
 Download 27.10.1 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.10.1.linux-powerpc64.tar.bz2)
 
