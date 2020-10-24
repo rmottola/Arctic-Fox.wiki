@@ -7,7 +7,7 @@ Download 27.11.0 32-bit PowerPC G3/G4/G5 Linux [Here](https://drive.google.com/f
 
 Download 27.10.1 64-bit PowerPC (Fedora/OpenSUSE/Debian) Linux (contributed by xeno74) [Here](http://www.xenosoft.de/arcticfox-27.10.1.linux-powerpc64.tar.bz2)
 
-Download 27.11.0 32-bit x86 Ubuntu 18 / 20, Debian 10 / Sid [Here](https://drive.google.com/file/d/1XZYtLG8k6m7CtcYhwfVdhA4qW1CO2dso/view?usp=sharing)
+Download 27.11.0 32-bit Intel Ubuntu 18 / 20, Debian 10 / Sid [Here](https://drive.google.com/file/d/1XZYtLG8k6m7CtcYhwfVdhA4qW1CO2dso/view?usp=sharing)
 
 Download 27.10.2a 32-bit Windows XP (contributed by roytam1) [Here](http://o.rthost.win/gpc/files1.rt/arcticfox-27.10.2a.win32-git-20201024.7z)
 
