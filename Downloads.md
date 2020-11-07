@@ -24,7 +24,7 @@ Looking for more browsers for 10.6, 10.7 & 10.8? Try [SpiderWeb](https://randomm
 
 32-bit Mac OS X 10.6
 
-![ppc32 linux screen shot](https://i.pinimg.com/564x/1e/f2/90/1ef29081acbebbbb4cc5296077209c3f.jpg)
+![ppc32 linux screen shot](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/fr/cp0/e15/q65/124030316_2073104992819389_1147320910517048168_o.jpg?_nc_cat=110&ccb=2&_nc_sid=ca434c&efg=eyJpIjoiYiJ9&_nc_ohc=IhvOsbnGV9gAX-s0vST&_nc_ht=scontent-ort2-2.xx&tp=14&oh=a1d5fbb7c741e46f9790875a53420f60&oe=5FCC5EAD)
 
 
 64-bit PowerPC Linux
