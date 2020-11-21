@@ -11,7 +11,7 @@ Download 27.11.0 64-bit Void-PPC (G5/BE glibc) [Here](https://drive.google.com/f
 
 Download 27.11.0 32-bit Intel Ubuntu 18 / 20, Debian 10 / Sid [Here](https://drive.google.com/file/d/1XZYtLG8k6m7CtcYhwfVdhA4qW1CO2dso/view?usp=sharing)
 
-Download 27.10.2a 32-bit Windows XP (contributed by roytam1) [Here](http://o.rthost.win/gpc/files1.rt/arcticfox-27.10.2a.win32-git-20201024.7z)
+Download 27.11.0 32-bit Windows XP (contributed by roytam1) [Here](http://o.rthost.win/gpc/files1.rt/arcticfox-27.11.0.win32-git-20201121.7z)
 
 Download 27.9.15 32-bit PowerPC OS X 10.4/10.5 (UNOFFICIAL) [Here](https://forums.macrumors.com/threads/so-this-finally-happened-sort-of.2172031/)
 
