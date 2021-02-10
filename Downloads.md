@@ -17,7 +17,7 @@ Download 27.9.15 32-bit PowerPC OS X 10.4/10.5 (UNOFFICIAL) [Here](https://forum
 
 Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) (use versions made for v27)
 
-Looking for more browsers for 10.6, 10.7 & 10.8? Try [SpiderWeb](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [InterWeb](https://randommacstuff.blogspot.com/p/interweb-browser.html) and/or [FF Legacy](https://parrotgeek.com/fxlegacy.html)
+Looking for more browsers for 10.6, 10.7 & 10.8? Try [SnowMonkey](https://randommacstuff.blogspot.com/p/snowmonkey-browser-for-os-x-106.html)and/or [SpiderWeb](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [InterWeb](https://randommacstuff.blogspot.com/p/interweb-browser.html) and/or [FF Legacy](https://parrotgeek.com/fxlegacy.html)
 
 [![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
 
