@@ -19,6 +19,8 @@ Add-ons, extensions and themes can be found [Here](http://addons.palemoon.org/) 
 
 Looking for more browsers for 10.6, 10.7 & 10.8? Try [SnowMonkey](https://randommacstuff.blogspot.com/p/snowmonkey-browser-for-os-x-106.html) and/or [SpiderWeb](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [InterWeb](https://randommacstuff.blogspot.com/p/interweb-browser.html) and/or [FF Legacy](https://parrotgeek.com/fxlegacy.html) and/or [Chromium-Legacy](https://github.com/blueboxd/chromium-legacy)
 
+Looking for more browsers for PowerPC Linux? Look [here](https://github.com/wicknix/SpiderWeb/wiki/Download)
+
 [![arcticfox32bit.png](https://i.postimg.cc/66nB5DkQ/arcticfox32bit.png)](https://postimg.cc/K4G60svX)
 
 
