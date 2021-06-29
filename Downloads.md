@@ -1,3 +1,4 @@
+If you like compiling your own browser, get the latest updated code from [here](https://github.com/rmottola/Arctic-Fox/tree/dev)
 
 Download 27.11.0 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1QjW4StKBmZkomSSyRDNGlzfKabRivNGG/view?usp=sharing)
 
