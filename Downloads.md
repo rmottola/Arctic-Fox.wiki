@@ -1,6 +1,6 @@
 If you like compiling your own browser, get the latest updated code from [here](https://github.com/rmottola/Arctic-Fox/tree/dev)
 
-From now on new releases can be found here: https://github.com/wicknix/Arctic-Fox/releases
+Currently available 27.12.0 packages can be found here: https://github.com/wicknix/Arctic-Fox/releases
 
 Download 27.11.0 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1QjW4StKBmZkomSSyRDNGlzfKabRivNGG/view?usp=sharing)
 
