@@ -1,8 +1,8 @@
 **Current release builds can be found here: https://github.com/wicknix/Arctic-Fox/releases**
 
-**PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 /10 / Sid and Void-PPC (glibc)**
+**PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 / 10 / 11 and Void-PPC (glibc)**
 
-**Mac OS X builds support 32-bit/64-bit 10.6 - 10.10**
+**Mac OS X builds support 32-bit 10.6 - 10.10**
 
 _Older release builds for various OS's are linked below._
 
