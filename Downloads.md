@@ -1,4 +1,4 @@
-**Current release builds can be found here: https://github.com/wicknix/Arctic-Fox/releases**
+**Current release builds can be found here: https://github.com/rmottola/Arctic-Fox/releases**
 
 **PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 / 10 / 11 and Void-PPC (glibc)**
 
