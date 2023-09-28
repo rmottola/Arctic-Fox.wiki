@@ -6,8 +6,6 @@
 
 _Older release builds for various OS's are linked below._
 
-Download 27.11.0 32-bit Intel Mac OS X 10.6 [Here](https://drive.google.com/file/d/1QjW4StKBmZkomSSyRDNGlzfKabRivNGG/view?usp=sharing)
-
 Download 27.11.0 32-bit Windows XP (contributed by roytam1) [Here](http://o.rthost.win/gpc/files1.rt/arcticfox-27.11.0.win32-git-20201121.7z)
 
 Download 27.9.15 32-bit PowerPC OS X 10.4/10.5 (UNOFFICIAL) [Here](https://forums.macrumors.com/threads/so-this-finally-happened-sort-of.2172031/)
