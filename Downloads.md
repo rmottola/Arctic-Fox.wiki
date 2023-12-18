@@ -1,16 +1,14 @@
 **Current release builds can be found here: https://github.com/rmottola/Arctic-Fox/releases**
 
-**PowerPC Linux 32-bit builds support Ubuntu 12 / 14 / 16, Debian 8 / 9 / 10 / 11 and Void-PPC (glibc)**
+**Mac OS X builds support 32-bit 10.6, 64bit for 10.6 and 10.7 or later**
 
-**Mac OS X builds support 32-bit 10.6 - 10.10**
+On 10.6, libc++ is needed, read more [here](https://github.com/rmottola/Arctic-Fox/wiki/libc---for-MacOS-10.6).
 
 _Older release builds for various OS's are linked below._
 
-Download 27.11.0 32-bit Windows XP (contributed by roytam1) [Here](http://o.rthost.win/gpc/files1.rt/arcticfox-27.11.0.win32-git-20201121.7z)
-
 Download 27.9.15 32-bit PowerPC OS X 10.4/10.5 (UNOFFICIAL) [Here](https://forums.macrumors.com/threads/so-this-finally-happened-sort-of.2172031/)
 
-Looking for more browsers for OS X 10.6, 10.7 & 10.8? Try [SnowMonkey](https://randommacstuff.blogspot.com/p/snowmonkey-browser-for-os-x-106.html) and/or [SpiderWeb](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [InterWeb](https://randommacstuff.blogspot.com/p/interweb-browser.html) and/or [FF Legacy](https://parrotgeek.com/fxlegacy.html) and/or [Chromium-Legacy](https://github.com/blueboxd/chromium-legacy)
+Looking for more browsers for OS X 10.6, 10.7 & 10.8? Try [SnowMonkey](https://randommacstuff.blogspot.com/p/snowmonkey-browser-for-os-x-106.html) and/or [SpiderWeb](https://randommacstuff.blogspot.com/p/spiderweb-browser.html) and/or [InterWeb](https://randommacstuff.blogspot.com/p/interweb-browser.html) and/or [FF Legacy](https://parrotgeek.com/fxlegacy.html) and/or [Chromium-Legacy](https://github.com/blueboxd/chromium-legacy) (recommended to good access for github)
 
 Looking for more browsers for PowerPC Linux? Look [here](https://github.com/wicknix/SpiderWeb/wiki/Download)
 
