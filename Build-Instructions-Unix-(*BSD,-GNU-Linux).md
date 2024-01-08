@@ -28,6 +28,18 @@ Some suggestions:
 * Don't overdo it with compiler flags and optimizations, start slowly. If in doubt, force `-O0` for optimizations and then work up
 * GCC 6.x and up need these optimiazations to be disabled: `-fno-delete-null-pointer-checks -fno-lifetime-dse -fno-schedule-insns2` The configure script should detect and set them for you, but often it doesn't work. Also, these cannot be set with clang, so try clang -O1 if you get strange crashes with -O2
 
+### To Build On FreeBSD
+*  --disable-precompiled-startupcache is needed since otherwise fails to start, even without taking in account of package failure https://github.com/rmottola/Arctic-Fox/issues/162
+
+### To Build on OpenBSD
+    * latest clang tried needs -O0 / -O1 or it will generate a crashing binary (x86-64 only)
+    * add LDFLAGS="-Wl,-z,wxneeded" to relax memory checks
+    * add TAR=gtar
+
+### To Build on NetBSD
+    * every gcc version tested worked, system one being OK up to gcc8
+
+
 
 ### Build
 Just run:
