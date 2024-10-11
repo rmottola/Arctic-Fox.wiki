@@ -51,6 +51,7 @@ On debian install:
 
 ### To Build on MacOS
     * MacPorts clang up to 6.0 work
+    * MacPorts clang 7.0 makes a hanging app ?
     * MacPorts clang 9.0 or later build, but yield crashing executable (at least with def. optimizations)
 
 
