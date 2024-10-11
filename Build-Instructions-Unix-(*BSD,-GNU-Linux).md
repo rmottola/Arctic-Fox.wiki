@@ -49,6 +49,9 @@ On debian install:
 ### To Build on NetBSD
     * every gcc version tested worked, system one being OK up to gcc8
 
+### To Build on MacOS
+    * MacPorts clang up to 6.0 work
+    * MacPorts clang 9.0 or later build, but yield crashing executable (at least with def. optimizations)
 
 
 ### Build
