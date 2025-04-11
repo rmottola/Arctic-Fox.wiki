@@ -19,6 +19,14 @@
 Either get a source archive for the specific release, or clone git. Run the following command in the directory where you want the source code to be.
 `git clone https://github.com/rmottola/Arctic-Fox.git`
 
+## Python 2.7
+Some distributions do not provide Python 2.7 since it is EOL. On Debian PPC old binaries no longer work tue to t64 time transition.
+
+I had success in compiling binaries myself, but shipped libffi doesn't work. **2.7.18** is needed or there libc issues too.
+
+`./configure --with-system-ffi`
+
+
 ## Build
 
 ### Configuration
@@ -29,6 +37,7 @@ Tweak and play with options sparingly!
 Some suggestions:
 * Don't overdo it with compiler flags and optimizations, start slowly. If in doubt, force `-O0` for optimizations and then work up
 * GCC 6.x and up need these optimiazations to be disabled: `-fno-delete-null-pointer-checks -fno-lifetime-dse -fno-schedule-insns2` The configure script should detect and set them for you, but often it doesn't work. Also, these cannot be set with clang, so try clang -O1 if you get strange crashes with -O2
+
 
 ### Linux
 
