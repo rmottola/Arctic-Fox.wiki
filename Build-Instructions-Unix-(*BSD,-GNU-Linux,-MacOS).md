@@ -35,8 +35,8 @@ Create a `.mozconfig` file in the directory where you checked out the sources. Y
 Tweak and play with options sparingly!
 
 Some suggestions:
-* Don't overdo it with compiler flags and optimizations, start slowly. If in doubt, force `-O0` for optimizations and then work up
-* GCC 6.x and up need these optimiazations to be disabled: `-fno-delete-null-pointer-checks -fno-lifetime-dse -fno-schedule-insns2` The configure script should detect and set them for you, but often it doesn't work. Also, these cannot be set with clang, so try clang -O1 if you get strange crashes with -O2
+* Don't overdo it with compiler flags and optimisations, start slowly. If in doubt, force `-O0` for optimisations and then work up
+* GCC 6.x and up need these optimizations to be disabled: `-fno-delete-null-pointer-checks -fno-lifetime-dse -fno-schedule-insns2` The configure script should detect and set them for you, but often it doesn't work. Also, these cannot be set with clang, so try clang -O1 if you get strange crashes with -O2
 
 
 ### Linux
@@ -46,6 +46,11 @@ On debian install:
 `gtk2.0-dev`
 `libasound2-dev`
 `libxt-dev`
+
+
+### To Build On Linux
+    * GCC tested up to 14.3 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int (appears not to work anymore)
+
 
 ### To Build On FreeBSD
 *  --disable-precompiled-startupcache is needed since otherwise fails to start, even without taking in account of package failure https://github.com/rmottola/Arctic-Fox/issues/162
@@ -59,9 +64,8 @@ On debian install:
     * every gcc version tested worked, system one being OK up to gcc8
 
 ### To Build on MacOS
-    * MacPorts clang up to 6.0 work
-    * MacPorts clang 7.0 makes a hanging app ?
-    * MacPorts clang 9.0 or later build, but yield crashing executable (at least with def. optimizations)
+    * MacPorts clang up to 7.0 work
+    * MacPorts clang 9.0 or later build, but yield crashing executable (at least with default optimisations)
 
 
 ### Build
