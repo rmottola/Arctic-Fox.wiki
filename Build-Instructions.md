@@ -13,3 +13,17 @@ Pale Moon references:
 
 TenFourFox reference:
 * [How To Build TenFourFox with MacPorts](https://github.com/classilla/tenfourfox/wiki/HowToBuildFPR)
+
+## Tests
+
+TenFourFox suggested JS Jit test:
+`cd js/src/jit-test/`
+`./jit_test.py -f ../../../obj-x86_64-pc-linux-gnu/dist/bin/js`
+
+Or:
+`js/src/jit-test/jit_test.py -f obj-x86_64-pc-linux-gnu/dist/bin/js`
+
+Fails for module StringIO
+
+
+
