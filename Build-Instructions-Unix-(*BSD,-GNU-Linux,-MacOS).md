@@ -3,16 +3,18 @@
 ## Basic Dependencies
 
 * GNU Compiler Collection (see below)
-* Python 2.7.x
+* Python 2.7.x (core package from sources is enough)
 * Exactly Autoconf 2.13
 * Yasm 1.2.0 or higher
 * XZ
+* zip + unzip
 * ccache
 * gtk2 or gtk3
 * Plenty of free disk space
 * At least 1 GB RAM free per CPU used during compilation
 * (limit using the mk_add_options MOZ_MAKE_FLAGS="-jN" option)
 * Various distribution specific development packages
+  * fontconfig >= 2.17 yield to https://github.com/rmottola/Arctic-Fox/issues/258
 
 ## Getting the source
 
@@ -49,11 +51,12 @@ On debian install:
 
 
 ### To Build On Linux
-    * GCC tested up to 14.3 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int (appears not to work anymore)
+    * GCC tested up to 14.3 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int 
 
 
 ### To Build On FreeBSD
 *  --disable-precompiled-startupcache is needed since otherwise fails to start, even without taking in account of package failure https://github.com/rmottola/Arctic-Fox/issues/162
+* GCC 13 is sweet-spot, clang has issues with hunspell, GCC14 has other issues
 
 ### To Build on OpenBSD
     * latest clang tried needs -O0 / -O1 or it will generate a crashing binary (x86-64 only)
@@ -62,6 +65,7 @@ On debian install:
 
 ### To Build on NetBSD
     * every gcc version tested worked, system one being OK up to gcc8
+    * drawback is that build always starts from scratch, proable NetBSD shell issue
 
 ### To Build on MacOS
     * MacPorts clang up to 7.0 work
