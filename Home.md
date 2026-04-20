@@ -2,7 +2,7 @@ Welcome to the Arctic-Fox wiki!
 
 Main features:
 
-    Based on the Goanna layout engine
+    Based on the Gecko & Goanna layout engine
     Safe: forked from mature Mozilla code and regularly updated
     Secure: Additional security features and security-aware development
     Familiar, efficient, fully customizable interface
