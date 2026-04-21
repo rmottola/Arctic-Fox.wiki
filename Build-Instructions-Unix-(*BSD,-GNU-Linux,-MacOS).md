@@ -22,7 +22,7 @@ Either get a source archive for the specific release, or clone git. Run the foll
 `git clone https://github.com/rmottola/Arctic-Fox.git`
 
 ## Python 2.7
-Some distributions do not provide Python 2.7 since it is EOL. On Debian PPC old binaries no longer work tue to t64 time transition.
+Some distributions do not provide Python 2.7 since it is EOL. On Debian PPC old binaries no longer work due to t64 time transition.
 
 I had success in compiling binaries myself, but shipped libffi doesn't work. **2.7.18** is needed or there libc issues too.
 
