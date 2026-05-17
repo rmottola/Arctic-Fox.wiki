@@ -2,7 +2,7 @@
 
 ## Basic Dependencies
 
-* GNU Compiler Collection (see below)
+* GNU Compiler Collection (see below) of CLang
 * Python 2.7.x (core package from sources is enough)
 * Exactly Autoconf 2.13
 * Yasm 1.2.0 or higher
@@ -24,9 +24,10 @@ Either get a source archive for the specific release, or clone git. Run the foll
 ## Python 2.7
 Some distributions do not provide Python 2.7 since it is EOL. On Debian PPC old binaries no longer work due to t64 time transition.
 
-I had success in compiling binaries myself, but shipped libffi doesn't work. **2.7.18** is needed or there libc issues too.
+I had success in compiling binaries myself. On Debian 13 amd64, just out of the box. But shipped libffi doesn't work sometimes (e.g. PPC).. **2.7.18** is needed or there libc issues too.
 
 `./configure --with-system-ffi`
+
 
 
 ## Build
@@ -49,14 +50,16 @@ On debian install:
 `libasound2-dev`
 `libxt-dev`
 
+Note: if autoconf2.13 is no longer available, you can retrieve it https://snapshot.debian.org/package/autoconf2.13/2.13-69/
 
 ### To Build On Linux
-    * GCC tested up to 14.3 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int 
+    * GCC tested up to 15.0 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int 
 
 
 ### To Build On FreeBSD
 *  --disable-precompiled-startupcache is needed since otherwise fails to start, even without taking in account of package failure https://github.com/rmottola/Arctic-Fox/issues/162
 * GCC 13 is sweet-spot, clang has issues with hunspell, GCC14 has other issues
+-> 47.1+ are broken during package stage!
 
 ### To Build on OpenBSD
     * latest clang tried needs -O0 / -O1 or it will generate a crashing binary (x86-64 only)
@@ -65,7 +68,7 @@ On debian install:
 
 ### To Build on NetBSD
     * every gcc version tested worked, system one being OK up to gcc8
-    * drawback is that build always starts from scratch, proable NetBSD shell issue
+    * drawback is that build always starts from scratch, probable NetBSD shell issue
 
 ### To Build on MacOS
     * MacPorts clang up to 7.0 work
