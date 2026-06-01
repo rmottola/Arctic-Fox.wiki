@@ -13,8 +13,6 @@
 * Plenty of free disk space
 * At least 1 GB RAM free per CPU used during compilation
 * (limit using the mk_add_options MOZ_MAKE_FLAGS="-jN" option)
-* Various distribution specific development packages
-  * fontconfig >= 2.17 yield to https://github.com/rmottola/Arctic-Fox/issues/258
 
 ## Getting the source
 
