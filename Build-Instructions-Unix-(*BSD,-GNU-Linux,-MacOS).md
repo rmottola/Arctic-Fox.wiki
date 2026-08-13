@@ -4,7 +4,7 @@
 
 * GNU Compiler Collection (see below) of CLang
 * Python 2.7.x (core package from sources is enough)
-* Exactly Autoconf 2.13
+* GNU M4
 * Yasm 1.2.0 or higher
 * XZ
 * zip + unzip
@@ -43,12 +43,11 @@ Some suggestions:
 ### Linux
 
 On debian install:
-`autoconf2.13`
-`gtk2.0-dev`
+`m4`
+`gtk2.0-dev` or `libgtk-3-dev`
 `libasound2-dev`
 `libxt-dev`
 
-Note: if autoconf2.13 is no longer available, you can retrieve it https://snapshot.debian.org/package/autoconf2.13/2.13-69/
 
 ### To Build On Linux
     * GCC tested up to 15.0 . On some Systems (e.g. SPARC) implicit-int triggers, in case use GCC 13 or fiddle with -Wno-implicit-int 
@@ -65,7 +64,7 @@ Note: if autoconf2.13 is no longer available, you can retrieve it https://snapsh
     * add TAR=gtar
 
 ### To Build on NetBSD
-    * every gcc version tested worked, system one being OK up to gcc8
+    * every gcc version tested worked
     * drawback is that build always starts from scratch, probable NetBSD shell issue
 
 ### To Build on MacOS
