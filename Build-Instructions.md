@@ -2,7 +2,7 @@
 
 As a guide, read the standard Unix instructions:
 
-[Unix Build Instructions](https://github.com/rmottola/Arctic-Fox/wiki/Build-Instructions-Unix-(*BSD,-GNU-Linux))
+[Unix Build Instructions](https://github.com/rmottola/Arctic-Fox/wiki/Build-Instructions-Unix-(*BSD,-GNU-Linux,-MacOS))
 
 
 See Also:
