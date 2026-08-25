@@ -22,9 +22,11 @@ Either get a source archive for the specific release, or clone git. Run the foll
 ## Python 2.7
 Some distributions do not provide Python 2.7 since it is EOL. On Debian PPC old binaries no longer work due to t64 time transition.
 
-I had success in compiling binaries myself. On Debian 13 amd64, just out of the box. But shipped libffi doesn't work sometimes (e.g. PPC).. **2.7.18** is needed or there libc issues too.
+I had success in compiling binaries myself. On Debian 13 amd64, just out of the box. Shipped libffi doesn't work sometimes (e.g. PPC).. **2.7.18** is needed or there libc issues too.
 
 `./configure --with-system-ffi`
+
+Be sure openssl headers are present (e.g. on debian, `apt-get install libssl-dev`)
 
 
 
